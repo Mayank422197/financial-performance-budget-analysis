@@ -1,0 +1,25 @@
+# Financial Performance & Budget Analysis
+
+## Project Overview
+
+Analyse actual versus budgeted performance, departmental expenditure, budget variances, and profitability trends.
+
+## Technology Stack
+
+Power BI, DAX, Financial KPIs, Data Visualisation
+
+## Project Status
+
+**Planned** - Project development has not started yet.
+
+## Objectives
+
+The project will be developed to demonstrate practical application of the listed tools and techniques in solving a real-world business problem.
+
+## Repository Contents
+
+Project datasets, analysis files, documentation, and deliverables will be added as development progresses.
+
+---
+
+*Part of Mayank's Data & Business Analyst Portfolio.*
